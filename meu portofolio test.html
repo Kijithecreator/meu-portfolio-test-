@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: rgb(111, 6, 231);
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 40px;
+      max-width: 800px;
+      margin: auto;
+    }
+    .projetos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Olá, eu sou Kiji 👋</h1>
+    <p>Desenvolvedor Web e Futuro programador</p>
+  </header>
+
+  <section>
+    <h2>Sobre mim</h2>
+    <p>Sou apaixonado por programação e adoro criar projetos para aprender.</p>
+  </section>
+
+  <section>
+    <h2>Projetos</h2>
+    <div class="projetos">
+      <div class="card">
+        <h3>Projeto 1</h3>
+        <p>Estou começando agora, e trabalhando em projetos novos.</p>
+        <a href="#">Ver projeto</a>
+      </div>
+      <div class="card">
+        <h3>Projeto 2</h3>
+        <p>Descrição curta do projeto.</p>
+        <a href="#">Ver projeto</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contato</h2>
+    <p>Email: kijironaldo@gmail.com</p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/seuusuario</a></p>
+    <p>GitHub: <a href="#">github.com/seuusuario</a></p>
+  </section>
+</body>
+</html>
